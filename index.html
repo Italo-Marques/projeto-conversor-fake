@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Conversor de Moedas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Conversor de Moedas</h1>
+      <p class="subtitle">Taxas simuladas — apenas para demonstração</p>
+    </header>
+
+    <form id="converterForm" class="card" autocomplete="off">
+      <div class="row">
+        <label for="valor">Valor</label>
+        <input id="valor" name="valor" type="number" min="0" step="any" placeholder="0.00" required>
+      </div>
+
+      <div class="row select-row">
+        <div>
+          <label for="moedaFrom">De</label>
+          <select id="moedaFrom" name="moedaFrom" aria-label="Moeda de origem"></select>
+        </div>
+
+        <div>
+          <label for="moedaTo">Para</label>
+          <select id="moedaTo" name="moedaTo" aria-label="Moeda de destino"></select>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btnConvert" type="submit" class="btn primary">Converter</button>
+        <button id="btnSwap" type="button" class="btn ghost" title="Trocar moedas">Trocar</button>
+      </div>
+
+      <div id="result" class="result" aria-live="polite"></div>
+    </form>
+
+    <footer class="footer">
+      <small>Projeto de demonstração — taxas fixas simuladas em JSON.</small>
+    </footer>
+  </main>
+
+  <script src="js/converter.js" defer></script>
+</body>
+</html>
